@@ -1,0 +1,49 @@
+texto,clase
+"Siempre entrega los trabajos varios días antes de la fecha límite y revisa dos veces las instrucciones.",disciplinado
+"Lleva un calendario detallado de parciales, exposiciones y entregas para no retrasarse en ninguna actividad.",disciplinado
+"Aunque trabaja en las tardes, organiza su tiempo para asistir a clase y estudiar cada semana.",disciplinado
+"Acostumbra leer el material antes de la clase para participar con preguntas bien formuladas.",disciplinado
+"Tiene sus apuntes ordenados por tema y suele repasar después de cada sesión.",disciplinado
+"Divide los proyectos largos en tareas pequeñas y las completa con bastante anticipación.",disciplinado
+"No suele dejar acumuladas las actividades porque prefiere avanzar poco a poco durante el semestre.",disciplinado
+"Cuando recibe una mala nota revisa en qué falló y ajusta su método de estudio inmediatamente.",disciplinado
+"Empieza el trabajo final la noche anterior y confía en que podrá terminarlo sin dormir.",procrastinador
+"Sabe desde hace semanas que hay examen, pero solo abre los apuntes unas horas antes.",procrastinador
+"Deja acumular lecturas, talleres y correos hasta que la fecha de entrega lo obliga a reaccionar.",procrastinador
+"Promete que esta vez sí comenzará temprano, aunque termina improvisando de nuevo al final.",procrastinador
+"Se distrae con facilidad y pospone el estudio hasta sentir una presión casi insoportable.",procrastinador
+"Tiene varias tareas pendientes porque siempre considera que todavía queda tiempo suficiente.",procrastinador
+"Pasa días enteros evitando un informe y al final lo entrega corriendo y con errores.",procrastinador
+"Necesita sentir urgencia para concentrarse, por eso casi todo lo hace a última hora.",procrastinador
+"Organiza a su equipo, reparte funciones y procura que todos entiendan el objetivo del proyecto.",lider_colaborativo
+"Cuando trabajan en grupo escucha las ideas de los demás y ayuda a convertirlas en un plan.",lider_colaborativo
+"Suele motivar a sus compañeros cuando el equipo pierde ritmo o confianza.",lider_colaborativo
+"No busca imponer su opinión, pero orienta la discusión para que el grupo avance.",lider_colaborativo
+"Si nota que alguien se está quedando atrás, le explica el tema y lo integra a la tarea.",lider_colaborativo
+"En las exposiciones colectivas coordina tiempos, ensayos y responsabilidades sin generar conflicto.",lider_colaborativo
+"Tiene facilidad para mediar cuando dos integrantes del grupo no están de acuerdo.",lider_colaborativo
+"Prefiere el trabajo compartido porque siente que el aprendizaje mejora cuando todos participan.",lider_colaborativo
+"No estudió mucho el tema, pero logra responder con seguridad usando intuición y algo de suerte.",improvisador
+"Arma presentaciones rápidas con lo primero que encuentra y luego confía en su capacidad de hablar.",improvisador
+"Cuando no entiende del todo una tarea intenta resolverla sobre la marcha durante la clase.",improvisador
+"Suele llegar sin preparación completa, aunque intenta salir adelante con creatividad.",improvisador
+"Resuelve problemas inventando estrategias en el momento, incluso si no son las más sólidas.",improvisador
+"No tiene un método fijo de estudio y depende mucho de lo que recuerde en el instante.",improvisador
+"Le va aceptablemente porque sabe reaccionar rápido, aunque rara vez planifica con tiempo.",improvisador
+"Prefiere confiar en su agilidad mental antes que dedicar horas a preparar cada actividad.",improvisador
+"Asiste a clase sin entusiasmo y rara vez participa, incluso cuando domina el tema.",desmotivado
+"Cumple apenas con lo mínimo porque siente que la carrera ya no le interesa como antes.",desmotivado
+"Muchas veces se pregunta si realmente vale la pena seguir haciendo esfuerzos académicos.",desmotivado
+"Entrega tareas incompletas no por incapacidad, sino porque ha perdido interés en mejorar.",desmotivado
+"Aunque antes era constante, ahora deja pasar oportunidades porque no encuentra propósito.",desmotivado
+"Se sienta al final del salón, evita intervenir y parece desconectado de casi todo.",desmotivado
+"No suele revisar retroalimentación porque piensa que ya nada cambiará demasiado.",desmotivado
+"Su rendimiento bajó cuando comenzó a sentir que estudiar era una obligación vacía.",desmotivado
+"Calcula con detalle cuánto necesita en cada evaluación para mantener un promedio exacto.",obsesivo_con_las_notas
+"Le preocupa más una décima en la calificación que haber comprendido parcialmente el tema.",obsesivo_con_las_notas
+"Revisa la plataforma varias veces al día para confirmar si ya publicaron una nota.",obsesivo_con_las_notas
+"Después de cada examen intenta estimar el puntaje con precisión casi matemática.",obsesivo_con_las_notas
+"Discute cada punto perdido porque siente que cualquier reducción afecta demasiado su meta.",obsesivo_con_las_notas
+"Se angustia cuando una actividad vale poco porque cree que no compensa el esfuerzo invertido.",obsesivo_con_las_notas
+"Aprende bien, pero vive pendiente del promedio y del ranking frente a sus compañeros.",obsesivo_con_las_notas
+"Antes de empezar un semestre ya está calculando qué nota necesita obtener en cada corte.",obsesivo_con_las_notas
